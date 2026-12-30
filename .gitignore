@@ -1,0 +1,11 @@
+.venv/
+.env*
+.ipynb_checkpoints/
+__pycache__/
+data/
+models/
+*.h5
+*.joblib
+*.pkl
+*.zip
+*.log

@@ -1,0 +1,6 @@
+Method,Correct,Total,Accuracy
+Decision Tree,389,389,1.0
+Random Forest,389,389,1.0
+Tuned Random Forest,389,389,1.0
+Location only,389,389,1.0
+Random Forest without location,210,389,0.5398457583547558
